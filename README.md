@@ -1,7 +1,14 @@
 # Orbit — Student Study Planner
 
-A unique, responsive study planning dashboard with missions, filters, progress, and a fully customizable focus timer.
+Orbit is a responsive student study planner with:
 
-Open the website through GitHub Pages at:
+- Customizable focus timers with exact hours and minutes
+- Start, pause, resume and reset controls
+- Weekly study missions
+- Subject filtering and search
+- Progress tracking
+- Mobile-responsive layouts
+
+Live site:
 
 https://elen199.github.io/Ips-project/
